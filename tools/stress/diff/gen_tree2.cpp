@@ -19,9 +19,10 @@ int main(int argc, char* argv[]) {
     for(int i = 1; i <= n; ++i) {
         perm[i] = i;
     }
-    random_shuffle(perm.begin() + 1, perm.end());
+    mt19937 rng(atoi(argv[1])); // random_shuffle no existe desde C++17
+    shuffle(perm.begin() + 1, perm.end(), rng);
     
-    random_shuffle(edges.begin(), edges.end()); // random order of edges
+    shuffle(edges.begin(), edges.end(), rng); // random order of edges
     
     for(pair<int, int> edge : edges) {
         int a = edge.first, b = edge.second;
