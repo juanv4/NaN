@@ -88,7 +88,7 @@ poly<> interpolate(vector<tp> x, vector<tp> y){ //TODO TEST
     poly<> q={1},S={0};
     for(tp a:x)q=poly<>({-a,1})*q;
     forn(i,x.size()){
-        poly<> Li=ruffini(q,x[i]).fst;
+        poly<> Li=ruffini(q,x[i]).first;
         Li=Li*(1.0/Li(x[i])); // change for int polynomials
         S=S+Li*y[i];
     }

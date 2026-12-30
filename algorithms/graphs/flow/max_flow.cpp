@@ -11,15 +11,15 @@ typedef long long tipo; // el tipo en que se mide el flow
 struct max_flow { // Edmonds-Karp, O(VE^2)
     int n;
     vector<vector<int>> g;
-    vector<vector<tipo>> cap; 
+    vector<vector<tipo>> cap, ini_cap; // ini_cap: capacidades originales (find_paths)
     // si n es grande (>5000), hay que usar un map de capacidades
 
     max_flow(int n): n(n){
-        g.resize(n), cap.resize(n, vi(n)); 
+        g.resize(n), cap.resize(n, vi(n)), ini_cap.resize(n, vi(n)); 
     }
     void add_edge(int x, int y, tipo z){
         g[x].pb(y), g[y].pb(x);
-        cap[x][y] += z;
+        cap[x][y] += z, ini_cap[x][y] += z;
     }
     tipo bfs(int s, int t, vector<int> &parent){
         fill(all(parent), -1);
@@ -85,7 +85,7 @@ struct max_flow { // Edmonds-Karp, O(VE^2)
 };
 
 // encontrar paths disjuntos (si tienen cap 1)
-// ini_cap es lo mismo que cap antes de correr el flow.
+// ini_cap guarda las capacidades originales (cap antes de correr el flow).
 vector<int> path;
 bool find_paths(int v, max_flow &mf){
     path.pb(v);

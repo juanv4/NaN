@@ -8,6 +8,7 @@
  */
 struct state {
     int len, link;
+    ll total; // # de substrings distintas desde este estado (count_substr)
     map<char,int> next;
 }; 
 

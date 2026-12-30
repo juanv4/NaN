@@ -80,6 +80,7 @@ ll count_substring(string &pal) {
 #define SZ(a) ((int)a.size())
 string lcsubstr(string s, string t) {
     string r = s + '#' + t + '$';
+    auto isInRange = [](int x, int a, int b){ return a <= x && x < b; }; // [a,b)
     int best = 0; int pos = 0;
     vector <int> sa = suffix_array(r);
     vector <int> lcp = lcp_construction(r, sa);

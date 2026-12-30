@@ -9,7 +9,7 @@
 struct FordFulkerson {
 	// Time complexity ((V+E) * MAXFLOW)
 	
-	vector < vector<arista> > g;
+	vector < vector<int> > g; // vecinos (las capacidades van en cap)
 	map < pair<int,int>,int > cap;
 	
 	FordFulkerson(int n) {
@@ -25,7 +25,7 @@ struct FordFulkerson {
 	void DFS(int cur, vector <int> &parent, vector<int> &flow, int prev, int cur_flow = INF) {
 		parent[cur] = prev;
 		flow[cur] = cur_flow;
-		for(auto [next] : g[cur]) {
+		for(int next : g[cur]) {
 			if(parent[next] != -1 or cap[{cur,next}] == 0) continue;
 			DFS(next,parent,flow,cur,min(cur_flow,cap[{cur,next}]));
 		}

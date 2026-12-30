@@ -85,17 +85,17 @@ vector<punto> inter_circ_circ(circ a, circ b) {
 
 void tangents(punto c, double r1, double r2, vector<recta> & ans) {
     double r = r2 - r1;
-    double z = c.xc.x + c.yc.y;
-    double d = z - rr;
+    double z = c.x*c.x + c.y*c.y;
+    double d = z - r*r;
     if (d < -EPS)  return;
     d = sqrt (abs (d));
-    recta l((c.x r + c.y * d) / z, (c.y * r - c.x * d) / z, r1);
+    recta l((c.x*r + c.y*d) / z, (c.y*r - c.x*d) / z, r1);
     ans.push_back (l);
 }
 
 vector<recta> tangents(circ a, circ b) {
     vector<recta> ans;
-    for (int i=-1; i<=1; i+=2) for (int j=-1; j<=1; j+=2) tangents (b.c-a.c, a.ri, b.rj, ans);
+    for (int i=-1; i<=1; i+=2) for (int j=-1; j<=1; j+=2) tangents (b.c-a.c, a.r*i, b.r*j, ans);
     forn(i,SZ(ans)) ans[i].p =ans[i].p + a.c;
     return ans;
 }

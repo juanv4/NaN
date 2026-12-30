@@ -41,7 +41,7 @@ struct Simplex {
             double mn=-EPS;
             forn(i,n)if(b[i]<mn)mn=b[i],x=i;
             if(x<0) break;
-            forr(i,m)if(A[x][i]<-EPS){y=i;break;}
+            forn(i,m)if(A[x][i]<-EPS){y=i;break;}
             assert(y>=0 && "No solution found"); // no solution to Ax<=b
             pivot(x,y);
         }

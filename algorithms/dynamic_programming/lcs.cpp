@@ -7,7 +7,7 @@
  */
 
 string LCS(string s1, string s2) { // O(n*m)
-    const int n = SZ(s1), SZ(s2);
+    const int n = SZ(s1), m = SZ(s2);
     int dp[n+1][m+1]; pair<int,int> last[n+1][m+1];
     forn(i,n+1) {
         forn(j,m+1) {

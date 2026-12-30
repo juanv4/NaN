@@ -19,9 +19,9 @@ struct punto { // Puede usarse para vectores
         return (abs(x-p.x) < EPS && abs(y-p.y) < EPS); // Para double
     }
     bool operator <(punto p) const {return x != p.x ? x < p.x : y < p.y;}
-    tipo arg() {return atan2(y,x);} 
-    tipo mod() {return sqrtl(x*x + y*y);}
-    tipo mod2() {return x*x + y*y;}
+    tipo arg() const {return atan2(y,x);} 
+    tipo mod() const {return sqrtl(x*x + y*y);}
+    tipo mod2() const {return x*x + y*y;}
 };
 
 punto operator*(tipo k, const punto &p) {return {k*p.x, k*p.y};}

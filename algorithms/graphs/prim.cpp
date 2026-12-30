@@ -20,7 +20,7 @@ struct arista
 
 struct compare
 {
-    bool operator()(arista a, arista b)
+    bool operator()(arista a, arista b) const
     {
         if(a.peso!=b.peso) return a.peso<b.peso;
         else return true;
@@ -35,7 +35,7 @@ vector <pair<ll,ll>> Prim(ll n)
     forn(i,v[n].size())
     {
         arista aux;
-        aux.n=n; aux.m=v[n][i].F; aux.peso=v[n][i].S;
+        aux.n=n; aux.m=v[n][i].first; aux.peso=v[n][i].second;
         s.insert(aux);
     }
     while(s.size()!=0)
@@ -48,7 +48,7 @@ vector <pair<ll,ll>> Prim(ll n)
         forn(i,v[fin].size())
         {
             arista aux;
-            aux.n=fin; aux.m=v[fin][i].F; aux.peso=v[fin][i].S;
+            aux.n=fin; aux.m=v[fin][i].first; aux.peso=v[fin][i].second;
             if(visto[aux.m]==false) s.insert(aux);
         }
     }

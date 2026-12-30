@@ -51,7 +51,7 @@ struct segtree { // Segtree for Sum Range Query
     }
 };
 
-//~ Max Sum Query
+/* Variante Max Sum Query: reemplazar node y op() de arriba por estos
 struct node {
 	tipo ans, pref, suff, sum, l, r;
 	node() {ans = pref = suff = sum = NEUT, l = r = -1;}
@@ -68,3 +68,4 @@ node op(node a, node b) {
 	aux.l = a.l; aux.r = b.r;
 	return aux;
 }
+*/

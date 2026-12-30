@@ -23,5 +23,5 @@ vector <ll> rabin_karp(string s, string t) {
         ll cur_h=(h[i+S]+m-h[i])%m;
         if(cur_h==(h_s*p_pow[i])%m) o.pb(i);
     }
-    return 0;
+    return o;
 }

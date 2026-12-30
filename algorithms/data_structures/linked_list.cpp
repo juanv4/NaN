@@ -9,7 +9,7 @@
 struct linked_list {
     ll n;
     vi l, r;
-    linked_list(int n): n(_n) {
+    linked_list(int _n): n(_n) {
         l.resize(n); r.resize(n);
         forn(i, n){
             l[i] = (i-1+n)%n;
