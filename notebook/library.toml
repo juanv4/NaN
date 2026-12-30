@@ -1,0 +1,188 @@
+# Notebook original: toda la biblioteca de algorithms/ (sin las copias _wf26).
+title = "NaN - Notebook completo"
+layout = "landscape" # como el Notebook C++ original
+
+[[sections]]
+title = "Contest Setup"
+entries = [
+  { path = "templates/cpp/solution.cpp", title = "Plantilla" },
+  { path = "templates/cpp/fast_io.cpp", title = "Fast IO" },
+  { path = "templates/cpp/timing.cpp", title = "Timing" },
+  { path = "templates/cpp/compiler_notes.sh", title = "Compiler Notes" },
+]
+
+[[sections]]
+title = "Data Structures"
+entries = [
+  { path = "algorithms/data_structures/coordinate_compression.cpp", title = "Compresion de coordenadas" },
+  { path = "algorithms/data_structures/dsu.cpp", title = "DSU (Union-Find)" },
+  { path = "algorithms/data_structures/fenwick.cpp", title = "Fenwick Tree (BIT)" },
+  { path = "algorithms/data_structures/implicit_treap.cpp", title = "Implicit Treap (array con split/merge)" },
+  { path = "algorithms/data_structures/indexed_set.cpp", title = "Indexed Set (pbds, order statistics tree)" },
+  { path = "algorithms/data_structures/indexed_set_custom.cpp", title = "Indexed Set casero (Treap ordenado)" },
+  { path = "algorithms/data_structures/linked_list.cpp", title = "Linked List circular sobre arrays" },
+  { path = "algorithms/data_structures/mo_distinct_queries.cpp", title = "Mo's Algorithm (D-Query: distintos en rango)" },
+  { path = "algorithms/data_structures/segment_tree_iterative/segtree_2d.cpp", title = "Segment Tree 2D (iterativo)" },
+  { path = "algorithms/data_structures/segment_tree_iterative/segtree_point_query.cpp", title = "Segment Tree iterativo (range update, point query)" },
+  { path = "algorithms/data_structures/segment_tree_iterative/segtree_range_query.cpp", title = "Segment Tree iterativo (point update, range query)" },
+  { path = "algorithms/data_structures/segment_tree_recursive/find_kth_min.cpp", title = "K-esimo minimo en rango (segtree persistente)" },
+  { path = "algorithms/data_structures/segment_tree_recursive/lazy_arithmetic_sum.cpp", title = "Segment Tree Lazy (suma de progresion aritmetica)" },
+  { path = "algorithms/data_structures/segment_tree_recursive/lazy_extreme.cpp", title = "Segment Tree Lazy (generico: range add + range sum)" },
+  { path = "algorithms/data_structures/segment_tree_recursive/merge_sort_tree.cpp", title = "Merge Sort Tree" },
+  { path = "algorithms/data_structures/segment_tree_recursive/persistent.cpp", title = "Segment Tree persistente (base, suma)" },
+  { path = "algorithms/data_structures/segment_tree_recursive/segtree.cpp", title = "Segment Tree recursivo (Sum Range Query)" },
+  { path = "algorithms/data_structures/sqrt_decomposition.cpp", title = "Sqrt Decomposition (suma con update aritmetico)" },
+  { path = "algorithms/data_structures/sum_min_k_multiset.cpp", title = "Suma de los k minimos (dos multisets)" },
+  { path = "algorithms/data_structures/treap.cpp", title = "Treap por clave (BST balanceado)" },
+]
+
+[[sections]]
+title = "Dynamic Programming"
+entries = [
+  { path = "algorithms/dynamic_programming/convex_hull_trick.cpp", title = "Convex Hull Trick (estatico)" },
+  { path = "algorithms/dynamic_programming/convex_hull_trick_dynamic.cpp", title = "Convex Hull Trick Dinamico (LineContainer)" },
+  { path = "algorithms/dynamic_programming/count_cycles.cpp", title = "Contar ciclos (DP sobre subconjuntos)" },
+  { path = "algorithms/dynamic_programming/divide_and_conquer_optimization.cpp", title = "Divide and Conquer DP Optimization" },
+  { path = "algorithms/dynamic_programming/elevator_problem.cpp", title = "Elevator Problem (DP sobre subconjuntos)" },
+  { path = "algorithms/dynamic_programming/knapsack.cpp", title = "Knapsack 0/1" },
+  { path = "algorithms/dynamic_programming/knapsack_big_w.cpp", title = "Knapsack con peso grande (DP por valor)" },
+  { path = "algorithms/dynamic_programming/knapsack_weighted.cpp", title = "Subset Sums con suma acotada" },
+  { path = "algorithms/dynamic_programming/knuth_optimization.cpp", title = "Knuth Optimization (DP de intervalos)" },
+  { path = "algorithms/dynamic_programming/lcs.cpp", title = "Longest Common Subsequence (LCS)" },
+  { path = "algorithms/dynamic_programming/li_chao_tree.cpp", title = "Li Chao Tree" },
+  { path = "algorithms/dynamic_programming/lis.cpp", title = "Longest Increasing Subsequence (LIS)" },
+  { path = "algorithms/dynamic_programming/merge_sort.cpp", title = "Merge Sort (con conteo de inversiones)" },
+]
+
+[[sections]]
+title = "Geometry"
+entries = [
+  { path = "algorithms/geometry/angular_sort.cpp", title = "Angular Sort" },
+  { path = "algorithms/geometry/calipers.cpp", title = "Rotating Calipers (diametro)" },
+  { path = "algorithms/geometry/closest_points.cpp", title = "Par de puntos mas cercano (sweep line)" },
+  { path = "algorithms/geometry/closest_points_monogon.cpp", title = "Par de puntos mas cercano (divide & conquer, enteros)" },
+  { path = "algorithms/geometry/complex.cpp", title = "Puntos con std::complex" },
+  { path = "algorithms/geometry/convex_hull.cpp", title = "Convex Hull" },
+  { path = "algorithms/geometry/formulas.cpp", title = "Formulas de geometria" },
+  { path = "algorithms/geometry/intersection_all.cpp", title = "Intersecciones geometricas (rectas, segmentos, circulos)" },
+  { path = "algorithms/geometry/kd_tree.cpp", title = "KD-Tree (vecino mas cercano)" },
+  { path = "algorithms/geometry/minimum_enclosing_circle.cpp", title = "Minimum Enclosing Circle" },
+  { path = "algorithms/geometry/point.cpp", title = "Template de punto / vector 2D" },
+  { path = "algorithms/geometry/point_in_polygon.cpp", title = "Punto en poligono" },
+]
+
+[[sections]]
+title = "Graphs"
+entries = [
+  { path = "algorithms/graphs/bellman_ford.cpp", title = "Bellman-Ford" },
+  { path = "algorithms/graphs/bfs.cpp", title = "BFS" },
+  { path = "algorithms/graphs/biconnected.cpp", title = "Componentes biconexas + Block-Cut Tree" },
+  { path = "algorithms/graphs/dfs.cpp", title = "DFS" },
+  { path = "algorithms/graphs/dijkstra.cpp", title = "Dijkstra" },
+  { path = "algorithms/graphs/directed_mst.cpp", title = "Directed MST" },
+  { path = "algorithms/graphs/dominator_tree.cpp", title = "Dominator Tree" },
+  { path = "algorithms/graphs/dynamic_connectivity.cpp", title = "Dynamic Connectivity (offline)" },
+  { path = "algorithms/graphs/eulerian_cycle.cpp", title = "Eulerian Path / Cycle" },
+  { path = "algorithms/graphs/flow/blossom.cpp", title = "Blossom (matching en grafo general)" },
+  { path = "algorithms/graphs/flow/dinic.cpp", title = "Dinic (Max Flow)" },
+  { path = "algorithms/graphs/flow/hopcroft_karp.cpp", title = "Hopcroft-Karp (matching bipartito)" },
+  { path = "algorithms/graphs/flow/hungarian.cpp", title = "Hungarian (Assignment Problem)" },
+  { path = "algorithms/graphs/flow/max_flow.cpp", title = "Max Flow (Edmonds-Karp)" },
+  { path = "algorithms/graphs/flow/max_flow_min_cost.cpp", title = "Max Flow Min Cost (SPFA)" },
+  { path = "algorithms/graphs/flow/max_flow_min_cost_multiedge.cpp", title = "Max Flow Min Cost (SPFA, con multiedge)" },
+  { path = "algorithms/graphs/flow/maximum_bipartite_matching.cpp", title = "Maximum Bipartite Matching (Kuhn)" },
+  { path = "algorithms/graphs/flow/min_cost_flow.cpp", title = "Min Cost Max Flow (Dijkstra + potenciales)" },
+  { path = "algorithms/graphs/floyd_warshall.cpp", title = "Floyd-Warshall" },
+  { path = "algorithms/graphs/ford_fulkerson.cpp", title = "Ford-Fulkerson (Max Flow)" },
+  { path = "algorithms/graphs/kruskal.cpp", title = "Kruskal (MST)" },
+  { path = "algorithms/graphs/prim.cpp", title = "Prim (MST)" },
+  { path = "algorithms/graphs/strongly_connected_components.cpp", title = "Componentes Fuertemente Conexas (Kosaraju)" },
+  { path = "algorithms/graphs/topological_sort.cpp", title = "Topological Sort" },
+  { path = "algorithms/graphs/two_sat.cpp", title = "2-SAT" },
+]
+
+[[sections]]
+title = "Math"
+cheatsheet = "notebook/cheatsheets/math.tex"
+entries = [
+  { path = "algorithms/math/bell.cpp", title = "Numeros de Bell" },
+  { path = "algorithms/math/berlekamp_massey.cpp", title = "Berlekamp-Massey" },
+  { path = "algorithms/math/binomial_coefficients.cpp", title = "Coeficientes Binomiales" },
+  { path = "algorithms/math/catalan.cpp", title = "Numeros de Catalan" },
+  { path = "algorithms/math/fft.cpp", title = "FFT (multiplicacion de polinomios)" },
+  { path = "algorithms/math/fft_mod.cpp", title = "FFT y FFT mod" },
+  { path = "algorithms/math/fht.cpp", title = "FHT / Walsh-Hadamard (convolucion XOR/AND/OR)" },
+  { path = "algorithms/math/fractions.cpp", title = "Fraccion exacta (racional)" },
+  { path = "algorithms/math/gaussian_elimination.cpp", title = "Gauss (sistema de ecuaciones modular)" },
+  { path = "algorithms/math/inverse_matrix.cpp", title = "Inversa de una matriz (modular)" },
+  { path = "algorithms/math/iterate_submask.cpp", title = "Iterar submascaras" },
+  { path = "algorithms/math/lagrange.cpp", title = "Interpolacion de Lagrange" },
+  { path = "algorithms/math/linear_rec.cpp", title = "Linear Recurrence (k-esimo termino)" },
+  { path = "algorithms/math/matrix_fast_pow.cpp", title = "Exponenciacion de matrices" },
+  { path = "algorithms/math/matrix_reduce.cpp", title = "Eliminacion Gaussiana (reduce)" },
+  { path = "algorithms/math/ntt.cpp", title = "NTT (Number Theoretic Transform)" },
+  { path = "algorithms/math/polynomial.cpp", title = "Polinomios (suma, producto, raices, division)" },
+  { path = "algorithms/math/print_int128.cpp", title = "Imprimir __int128" },
+  { path = "algorithms/math/random.cpp", title = "Random (mt19937)" },
+  { path = "algorithms/math/shortest_path_matrix_exp.cpp", title = "Camino minimo con exactamente k aristas (min-plus matrix)" },
+  { path = "algorithms/math/simplex.cpp", title = "Simplex (programacion lineal)" },
+  { path = "algorithms/math/simpson.cpp", title = "Integracion numerica (regla de Simpson)" },
+]
+
+[[sections]]
+title = "Number Theory"
+entries = [
+  { path = "algorithms/number_theory/binary_exponentiation_inverse.cpp", title = "Exponenciacion binaria + inverso modular" },
+  { path = "algorithms/number_theory/chinese_remainder.cpp", title = "Teorema Chino del Resto (CRT)" },
+  { path = "algorithms/number_theory/diophantine.cpp", title = "Ecuacion Diofantica (Euclides extendido)" },
+  { path = "algorithms/number_theory/discrete_log.cpp", title = "Logaritmo Discreto (baby-step giant-step)" },
+  { path = "algorithms/number_theory/discrete_root.cpp", title = "Raiz Discreta (discrete root)" },
+  { path = "algorithms/number_theory/divisors.cpp", title = "Divisores de n (a partir de sus primos)" },
+  { path = "algorithms/number_theory/miller_rabin_pollard_rho.cpp", title = "Factorizacion rapida (Miller-Rabin + Pollard's rho)" },
+  { path = "algorithms/number_theory/mod_ops.cpp", title = "Operaciones modulares (MOD global)" },
+  { path = "algorithms/number_theory/modint.cpp", title = "Modular Int (modint)" },
+  { path = "algorithms/number_theory/moebius.cpp", title = "Criba lineal de Moebius" },
+  { path = "algorithms/number_theory/prime_sieve.cpp", title = "Criba de primos" },
+  { path = "algorithms/number_theory/totient_sieve.cpp", title = "Criba lineal de phi de Euler" },
+]
+
+[[sections]]
+title = "Python"
+entries = [
+  { path = "algorithms/python/numbers.py", title = "Numbers" },
+  { path = "algorithms/python/strings.py", title = "Strings" },
+]
+
+[[sections]]
+title = "Strings"
+entries = [
+  { path = "algorithms/strings/aho_corasick.cpp", title = "Aho-Corasick" },
+  { path = "algorithms/strings/dynamic_hash.cpp", title = "Hashing dinamico (con BIT)" },
+  { path = "algorithms/strings/find_kth_substr_repetitions.cpp", title = "K-esima substring (contando repeticiones)" },
+  { path = "algorithms/strings/hashing.cpp", title = "Hashing de strings (doble mod)" },
+  { path = "algorithms/strings/manacher.cpp", title = "Manacher (palindromos)" },
+  { path = "algorithms/strings/palindromic_tree.cpp", title = "Palindromic Tree (Eertree)" },
+  { path = "algorithms/strings/prefix_function.cpp", title = "Prefix Function (KMP)" },
+  { path = "algorithms/strings/rabin_karp.cpp", title = "Rabin-Karp" },
+  { path = "algorithms/strings/suffix_array.cpp", title = "Suffix Array (+ LCP y aplicaciones)" },
+  { path = "algorithms/strings/suffix_automaton.cpp", title = "Suffix Automaton" },
+  { path = "algorithms/strings/trie.cpp", title = "Trie" },
+  { path = "algorithms/strings/z_function.cpp", title = "Z Function" },
+]
+
+[[sections]]
+title = "Trees"
+entries = [
+  { path = "algorithms/trees/binary_lifting.cpp", title = "Binary Lifting (k-esimo ancestro)" },
+  { path = "algorithms/trees/centroid.cpp", title = "Centroid Decomposition (arbol de centroides)" },
+  { path = "algorithms/trees/centroid_cses.cpp", title = "Centroid Decomposition (version funciones)" },
+  { path = "algorithms/trees/diameter.cpp", title = "Diametro de un arbol" },
+  { path = "algorithms/trees/dsu_on_tree.cpp", title = "DSU on Tree (small to large)" },
+  { path = "algorithms/trees/dynamic_connectivity.cpp", title = "Dynamic Connectivity offline" },
+  { path = "algorithms/trees/find_centroid.cpp", title = "Centroide de un arbol" },
+  { path = "algorithms/trees/hld.cpp", title = "Heavy-Light Decomposition" },
+  { path = "algorithms/trees/isomorphism_centroid.cpp", title = "Isomorfismo de arboles (por centroide)" },
+  { path = "algorithms/trees/lca.cpp", title = "LCA (Binary Lifting)" },
+  { path = "algorithms/trees/link_cut_tree.cpp", title = "Link-Cut Tree" },
+  { path = "algorithms/trees/small_to_large.cpp", title = "Small to Large (merging en arboles)" },
+]

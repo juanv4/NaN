@@ -30,6 +30,8 @@ def load_manifest(path: Path, root: Path = ROOT) -> dict:
         raise ValueError('Manifest needs a nonempty title')
     if not isinstance(manifest.get('sections'), list) or not manifest['sections']:
         raise ValueError('Manifest needs ordered sections')
+    if manifest.get('layout', 'portrait') not in ('portrait', 'landscape'):
+        raise ValueError('Manifest layout must be "portrait" or "landscape"')
     seen: set[str] = set()
     for section in manifest['sections']:
         if not isinstance(section.get('title'), str) or not section['title'].strip():
@@ -57,11 +59,15 @@ def tex_escape(text: str) -> str:
     return ''.join(replacements.get(char, char) for char in text)
 
 
-def generate(manifest_path: Path, root: Path = ROOT) -> Path:
+def generate(manifest_path: Path, root: Path = ROOT, bw: bool = False) -> Path:
     """Copy selected sources verbatim; all generated files stay under build/."""
     manifest = load_manifest(manifest_path, root)
     header = (root / 'notebook/header.tex').read_text(encoding='utf-8')
-    output = root / 'build' / manifest_path.stem
+    if bw:  # notebook/header.tex switches to its black-and-white palette
+        header = r'\def\nbbw{1}' + '\n' + header
+    if manifest.get('layout') == 'landscape':  # header.tex switches to A4 landscape
+        header = r'\def\nblandscape{1}' + '\n' + header
+    output = root / 'build' / (manifest_path.stem + ('_bw' if bw else ''))
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True)
@@ -88,8 +94,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', type=Path, default=ROOT / 'notebook/world_finals.toml')
     parser.add_argument('--sources-only', action='store_true', help='Generate without a TeX installation')
+    parser.add_argument('--bw', action='store_true', help='Black-and-white variant for printing without color')
     args = parser.parse_args()
-    tex = generate(args.manifest.resolve())
+    tex = generate(args.manifest.resolve(), bw=args.bw)
     if not args.sources_only:
         if shutil.which('tectonic'):
             command = ['tectonic', tex.name]

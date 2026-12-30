@@ -1,6 +1,12 @@
 %"The PDF file may contain up to 25 pages of reference material, single-sided, letter or A4 size, with text and illustrations readable by a person with correctable eyesight without magnification from a distance of 1/2 meter."
 
-\documentclass[9pt,portrait,twocolumn,a4paper,notitlepage]{article}
+% build_notebook.py define \nblandscape antes de este header cuando el manifest
+% pide layout = "landscape": A4 apaisado como el Notebook C++ original.
+\ifdefined\nblandscape
+	\documentclass[10pt,landscape,twocolumn,a4paper,notitlepage]{article}
+\else
+	\documentclass[9pt,portrait,twocolumn,a4paper,notitlepage]{article}
+\fi
 \usepackage{hyperref}
 \usepackage[english, activeacute]{babel}
 \usepackage[utf8]{inputenc}
@@ -16,28 +22,54 @@
 \usepackage{etoolbox}
 
 %%% Margenes
-\setlength{\columnsep}{0.2in}    % Reducir separación entre columnas
 \setlength{\columnseprule}{0.5pt}    % default=0pt (no line)
-
-\addtolength{\textheight}{2.5in}  % Aumentar más la altura del texto
-\addtolength{\topmargin}{-1.0in}  % Reducir más el margen superior
-
-\addtolength{\textwidth}{1.2in}   % Aumentar más el ancho del texto
-\addtolength{\oddsidemargin}{-0.6in} % Reducir más el margen izquierdo
-
-\setlength{\headsep}{0.05in}      % Reducir espacio entre header y texto
 \setlength{\parskip}{0in}
-\setlength{\headheight}{12pt}     % Reducir altura del header
 \setlength{\parindent}{0mm}
+\ifdefined\nblandscape % valores del header del Notebook C++ original
+	\setlength{\columnsep}{0.25in}
+	\addtolength{\textheight}{2.35in}
+	\addtolength{\topmargin}{-0.9in}
+	\addtolength{\textwidth}{1.1in}
+	\addtolength{\oddsidemargin}{-0.55in}
+	\setlength{\headsep}{0.08in}
+	\setlength{\headheight}{15pt}
+\else
+	\setlength{\columnsep}{0.2in}    % Reducir separación entre columnas
+	\addtolength{\textheight}{2.5in}  % Aumentar más la altura del texto
+	\addtolength{\topmargin}{-1.0in}  % Reducir más el margen superior
+	\addtolength{\textwidth}{1.2in}   % Aumentar más el ancho del texto
+	\addtolength{\oddsidemargin}{-0.6in} % Reducir más el margen izquierdo
+	\setlength{\headsep}{0.05in}      % Reducir espacio entre header y texto
+	\setlength{\headheight}{12pt}     % Reducir altura del header
+\fi
 
 %%% Encabezado y pie de pagina
 \pagestyle{fancy}
 \fancyhead[LO]{\textbf{\title}}
-%\fancyhead[C]{\leftmark\ -\ \rightmark}
+\ifdefined\nblandscape\fancyhead[C]{\leftmark\ -\ \rightmark}\fi % en vertical no entra
 \fancyhead[RO]{Page \thepage\ of \pageref{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 \fancyfoot{}
 \definecolor{darkblue}{rgb}{0,0,0.4}
+
+%%% Paleta del codigo
+% build_notebook.py --bw define \nbbw antes de este header para armar la
+% variante en blanco y negro (para imprimir sin color). Ahi todo sale en
+% negro y la distincion entre keywords, comentarios y strings se mantiene
+% con negrita e italica en vez de color.
+\ifdefined\nbbw
+	\newcommand{\nbkwstyle}{\color{black}\bfseries}
+	\newcommand{\nbstrstyle}{\color{black}}
+	\newcommand{\nbcmtstyle}{\color{black}\itshape}
+	\newcommand{\nbhashstyle}{\color{black}\itshape}
+	\hypersetup{hidelinks}  % sin recuadros de color en los links del indice
+\else
+	\newcommand{\nbkwstyle}{\color{darkblue}}
+	\newcommand{\nbstrstyle}{\color{magenta}}
+	\newcommand{\nbcmtstyle}{\color{RedOrange}}
+	\newcommand{\nbhashstyle}{\color{OliveGreen}}
+\fi
+
 %%% Configuracion de Listings
 \lstloadlanguages{C++,Python}
 \lstnewenvironment{code}
@@ -54,10 +86,10 @@
 	numbers=left, numberstyle=\tiny, stepnumber=1, numbersep=9pt,
 	frame=l, framesep=3pt,
     basicstyle=\ttfamily,
-    keywordstyle=\color{darkblue}\ttfamily,
-    stringstyle=\color{magenta}\ttfamily,
-    commentstyle=\color{RedOrange}\ttfamily,
-    morecomment=[l][\color{OliveGreen}]{\#}
+    keywordstyle=\nbkwstyle\ttfamily,
+    stringstyle=\nbstrstyle\ttfamily,
+    commentstyle=\nbcmtstyle\ttfamily,
+    morecomment=[l][\nbhashstyle]{\#}
 }
 
 \lstdefinestyle{C++}{
@@ -70,10 +102,10 @@
 	numbers=left, numberstyle=\tiny, stepnumber=1, numbersep=9pt,
 	frame=l, framesep=3pt,
     basicstyle=\ttfamily,
-    keywordstyle=\color{darkblue}\ttfamily,
-    stringstyle=\color{magenta}\ttfamily,
-    commentstyle=\color{RedOrange}\ttfamily,
-    morecomment=[l][\color{OliveGreen}]{\#}
+    keywordstyle=\nbkwstyle\ttfamily,
+    stringstyle=\nbstrstyle\ttfamily,
+    commentstyle=\nbcmtstyle\ttfamily,
+    morecomment=[l][\nbhashstyle]{\#}
 }
 
 \lstdefinestyle{python}{
@@ -120,7 +152,11 @@
 
 %\input{preamble.tex}
 \begin{document}
-\def\title{Universidad Nacional de La Plata - NaN (Need a Name)}
+\ifdefined\nblandscape % mas corto: al centro del encabezado va la seccion
+	\def\title{UNLP - NaN (Need a Name)}
+\else
+	\def\title{Universidad Nacional de La Plata - NaN (Need a Name)}
+\fi
 %.\\[0.2cm]
 \centering{\LARGE\textbf{NaN (Need a Name)}} \\[0.5cm]
 %\centering{\includegraphics[width=5.5cm]{NaN.png}}
