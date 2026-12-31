@@ -1,0 +1,23 @@
+# <snippet>: <snippets that must be pasted above it, in order>
+# "fragment" marks code that is not meant to compile on its own.
+geometry/angular_sort.cpp: geometry/point.cpp
+geometry/calipers.cpp: geometry/point.cpp
+geometry/complex.cpp: fragment
+geometry/convex_hull.cpp: geometry/point.cpp
+geometry/convex_hull_wf26.cpp: geometry/point_wf26.cpp
+geometry/formulas.cpp: geometry/point.cpp geometry/intersection_all.cpp
+geometry/formulas_wf26.cpp: geometry/point_wf26.cpp geometry/intersection_all.cpp
+geometry/intersection_all.cpp: geometry/point.cpp
+geometry/minimum_enclosing_circle.cpp: geometry/point.cpp geometry/intersection_all.cpp math/random.cpp
+geometry/point_in_polygon.cpp: geometry/point.cpp
+geometry/point_in_polygon_wf26.cpp: geometry/point_wf26.cpp
+graphs/directed_mst.cpp: graphs/dynamic_connectivity.cpp
+math/berlekamp_massey.cpp: number_theory/binary_exponentiation_inverse.cpp
+math/catalan.cpp: math/binomial_coefficients.cpp
+math/inverse_matrix.cpp: number_theory/mod_ops.cpp
+math/inverse_matrix_wf26.cpp: math/gaussian_elimination_wf26.cpp
+math/iterate_submask.cpp: fragment
+math/ntt.cpp: number_theory/binary_exponentiation_inverse.cpp
+number_theory/discrete_root.cpp: number_theory/binary_exponentiation_inverse.cpp
+strings/dynamic_hash_wf26.cpp: number_theory/binary_exponentiation_inverse_wf26.cpp
+trees/hld.cpp: data_structures/segment_tree_iterative/segtree_range_query.cpp

@@ -1,0 +1,344 @@
+data_structures/coordinate_compression.cpp	c++17	OK
+data_structures/coordinate_compression.cpp	gnu++20	OK
+data_structures/coordinate_compression_wf26.cpp	c++17	OK
+data_structures/coordinate_compression_wf26.cpp	gnu++20	OK
+data_structures/dsu.cpp	c++17	OK
+data_structures/dsu.cpp	gnu++20	OK
+data_structures/fenwick.cpp	c++17	OK
+data_structures/fenwick.cpp	gnu++20	OK
+data_structures/implicit_treap.cpp	c++17	'DBG' was not declared in this scope
+data_structures/implicit_treap.cpp	gnu++20	'DBG' was not declared in this scope
+data_structures/indexed_set.cpp	c++17	redefinition of 'int main()'
+data_structures/indexed_set.cpp	gnu++20	redefinition of 'int main()'
+data_structures/indexed_set_custom.cpp	c++17	OK
+data_structures/indexed_set_custom.cpp	gnu++20	OK
+data_structures/indexed_set_wf26.cpp	c++17	's' does not name a type
+data_structures/indexed_set_wf26.cpp	gnu++20	's' does not name a type
+data_structures/linked_list.cpp	c++17	OK
+data_structures/linked_list.cpp	gnu++20	OK
+data_structures/mo_distinct_queries.cpp	c++17	'MAXN' was not declared in this scope
+data_structures/mo_distinct_queries.cpp	gnu++20	'MAXN' was not declared in this scope
+data_structures/segment_tree_iterative/segtree_2d.cpp	c++17	OK
+data_structures/segment_tree_iterative/segtree_2d.cpp	gnu++20	OK
+data_structures/segment_tree_iterative/segtree_2d_wf26.cpp	c++17	OK
+data_structures/segment_tree_iterative/segtree_2d_wf26.cpp	gnu++20	OK
+data_structures/segment_tree_iterative/segtree_point_query.cpp	c++17	OK
+data_structures/segment_tree_iterative/segtree_point_query.cpp	gnu++20	OK
+data_structures/segment_tree_iterative/segtree_range_query.cpp	c++17	OK
+data_structures/segment_tree_iterative/segtree_range_query.cpp	gnu++20	OK
+data_structures/segment_tree_iterative/segtree_range_query_wf26.cpp	c++17	OK
+data_structures/segment_tree_iterative/segtree_range_query_wf26.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/find_kth_min.cpp	c++17	OK
+data_structures/segment_tree_recursive/find_kth_min.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/lazy_arithmetic_sum.cpp	c++17	OK
+data_structures/segment_tree_recursive/lazy_arithmetic_sum.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/lazy_extreme.cpp	c++17	OK
+data_structures/segment_tree_recursive/lazy_extreme.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/lazy_extreme_wf26.cpp	c++17	OK
+data_structures/segment_tree_recursive/lazy_extreme_wf26.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/merge_sort_tree.cpp	c++17	OK
+data_structures/segment_tree_recursive/merge_sort_tree.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/persistent.cpp	c++17	OK
+data_structures/segment_tree_recursive/persistent.cpp	gnu++20	OK
+data_structures/segment_tree_recursive/segtree.cpp	c++17	OK
+data_structures/segment_tree_recursive/segtree.cpp	gnu++20	OK
+data_structures/sqrt_decomposition.cpp	c++17	'RAYA' was not declared in this scope
+data_structures/sqrt_decomposition.cpp	gnu++20	'RAYA' was not declared in this scope
+data_structures/sum_min_k_multiset.cpp	c++17	'assert' was not declared in this scope
+data_structures/sum_min_k_multiset.cpp	gnu++20	'assert' was not declared in this scope
+data_structures/treap.cpp	c++17	OK
+data_structures/treap.cpp	gnu++20	OK
+dynamic_programming/convex_hull_trick.cpp	c++17	'assert' was not declared in this scope
+dynamic_programming/convex_hull_trick.cpp	gnu++20	'assert' was not declared in this scope
+dynamic_programming/convex_hull_trick_dynamic.cpp	c++17	OK
+dynamic_programming/convex_hull_trick_dynamic.cpp	gnu++20	OK
+dynamic_programming/convex_hull_trick_dynamic_wf26.cpp	c++17	OK
+dynamic_programming/convex_hull_trick_dynamic_wf26.cpp	gnu++20	OK
+dynamic_programming/count_cycles.cpp	c++17	OK
+dynamic_programming/count_cycles.cpp	gnu++20	OK
+dynamic_programming/divide_and_conquer_optimization.cpp	c++17	'INF' was not declared in this scope
+dynamic_programming/divide_and_conquer_optimization.cpp	gnu++20	'INF' was not declared in this scope
+dynamic_programming/divide_and_conquer_optimization_wf26.cpp	c++17	'INF' was not declared in this scope
+dynamic_programming/divide_and_conquer_optimization_wf26.cpp	gnu++20	'INF' was not declared in this scope
+dynamic_programming/elevator_problem.cpp	c++17	OK
+dynamic_programming/elevator_problem.cpp	gnu++20	OK
+dynamic_programming/knapsack.cpp	c++17	OK
+dynamic_programming/knapsack.cpp	gnu++20	OK
+dynamic_programming/knapsack_big_w.cpp	c++17	'INF' was not declared in this scope
+dynamic_programming/knapsack_big_w.cpp	gnu++20	'INF' was not declared in this scope
+dynamic_programming/knapsack_weighted.cpp	c++17	OK
+dynamic_programming/knapsack_weighted.cpp	gnu++20	OK
+dynamic_programming/knapsack_weighted_wf26.cpp	c++17	OK
+dynamic_programming/knapsack_weighted_wf26.cpp	gnu++20	OK
+dynamic_programming/knuth_optimization.cpp	c++17	OK
+dynamic_programming/knuth_optimization.cpp	gnu++20	OK
+dynamic_programming/knuth_optimization_wf26.cpp	c++17	OK
+dynamic_programming/knuth_optimization_wf26.cpp	gnu++20	OK
+dynamic_programming/lcs.cpp	c++17	OK
+dynamic_programming/lcs.cpp	gnu++20	OK
+dynamic_programming/li_chao_tree.cpp	c++17	OK
+dynamic_programming/li_chao_tree.cpp	gnu++20	OK
+dynamic_programming/lis.cpp	c++17	OK
+dynamic_programming/lis.cpp	gnu++20	OK
+dynamic_programming/lis_wf26.cpp	c++17	OK
+dynamic_programming/lis_wf26.cpp	gnu++20	OK
+dynamic_programming/merge_sort.cpp	c++17	OK
+dynamic_programming/merge_sort.cpp	gnu++20	OK
+geometry/angular_sort.cpp	c++17	OK
+geometry/angular_sort.cpp	gnu++20	OK
+geometry/calipers.cpp	c++17	'ld' does not name a type; did you mean 'll'?
+geometry/calipers.cpp	gnu++20	'ld' does not name a type; did you mean 'll'?
+geometry/closest_points.cpp	c++17	OK
+geometry/closest_points.cpp	gnu++20	OK
+geometry/closest_points_monogon.cpp	c++17	OK
+geometry/closest_points_monogon.cpp	gnu++20	OK
+geometry/complex.cpp	c++17	SKIP
+geometry/complex.cpp	gnu++20	SKIP
+geometry/convex_hull.cpp	c++17	'ld' does not name a type; did you mean 'll'?
+geometry/convex_hull.cpp	gnu++20	'ld' does not name a type; did you mean 'll'?
+geometry/convex_hull_wf26.cpp	c++17	'ld' does not name a type; did you mean 'll'?
+geometry/convex_hull_wf26.cpp	gnu++20	'ld' does not name a type; did you mean 'll'?
+geometry/formulas.cpp	c++17	redefinition of 'tipo dist_point_line(punto&, recta&)'
+geometry/formulas.cpp	gnu++20	redefinition of 'tipo dist_point_line(punto&, recta&)'
+geometry/formulas_wf26.cpp	c++17	OK
+geometry/formulas_wf26.cpp	gnu++20	OK
+geometry/intersection_all.cpp	c++17	OK
+geometry/intersection_all.cpp	gnu++20	OK
+geometry/kd_tree.cpp	c++17	'EPS' was not declared in this scope
+geometry/kd_tree.cpp	gnu++20	'EPS' was not declared in this scope
+geometry/minimum_enclosing_circle.cpp	c++17	'ld' was not declared in this scope; did you mean 'll'?
+geometry/minimum_enclosing_circle.cpp	gnu++20	'ld' was not declared in this scope; did you mean 'll'?
+geometry/point.cpp	c++17	OK
+geometry/point.cpp	gnu++20	OK
+geometry/point_in_polygon.cpp	c++17	OK
+geometry/point_in_polygon.cpp	gnu++20	OK
+geometry/point_in_polygon_wf26.cpp	c++17	OK
+geometry/point_in_polygon_wf26.cpp	gnu++20	OK
+geometry/point_wf26.cpp	c++17	OK
+geometry/point_wf26.cpp	gnu++20	OK
+graphs/bellman_ford.cpp	c++17	OK
+graphs/bellman_ford.cpp	gnu++20	OK
+graphs/bellman_ford_wf26.cpp	c++17	OK
+graphs/bellman_ford_wf26.cpp	gnu++20	OK
+graphs/bfs.cpp	c++17	OK
+graphs/bfs.cpp	gnu++20	OK
+graphs/biconnected.cpp	c++17	'vii' was not declared in this scope; did you mean 'vi'?
+graphs/biconnected.cpp	gnu++20	'vii' was not declared in this scope; did you mean 'vi'?
+graphs/biconnected_wf26.cpp	c++17	'vii' was not declared in this scope; did you mean 'vi'?
+graphs/biconnected_wf26.cpp	gnu++20	'vii' was not declared in this scope; did you mean 'vi'?
+graphs/dfs.cpp	c++17	OK
+graphs/dfs.cpp	gnu++20	OK
+graphs/dijkstra.cpp	c++17	OK
+graphs/dijkstra.cpp	gnu++20	OK
+graphs/dijkstra_wf26.cpp	c++17	'tipo' does not name a type
+graphs/dijkstra_wf26.cpp	gnu++20	'tipo' does not name a type
+graphs/directed_mst.cpp	c++17	OK
+graphs/directed_mst.cpp	gnu++20	OK
+graphs/dominator_tree.cpp	c++17	OK
+graphs/dominator_tree.cpp	gnu++20	OK
+graphs/dynamic_connectivity.cpp	c++17	OK
+graphs/dynamic_connectivity.cpp	gnu++20	OK
+graphs/dynamic_connectivity_wf26.cpp	c++17	'assert' was not declared in this scope
+graphs/dynamic_connectivity_wf26.cpp	gnu++20	'assert' was not declared in this scope
+graphs/eulerian_cycle.cpp	c++17	'MAXN' was not declared in this scope
+graphs/eulerian_cycle.cpp	gnu++20	'MAXN' was not declared in this scope
+graphs/flow/blossom.cpp	c++17	OK
+graphs/flow/blossom.cpp	gnu++20	OK
+graphs/flow/blossom_wf26.cpp	c++17	OK
+graphs/flow/blossom_wf26.cpp	gnu++20	OK
+graphs/flow/dinic.cpp	c++17	'INF' was not declared in this scope
+graphs/flow/dinic.cpp	gnu++20	'INF' was not declared in this scope
+graphs/flow/hopcroft_karp.cpp	c++17	OK
+graphs/flow/hopcroft_karp.cpp	gnu++20	OK
+graphs/flow/hungarian.cpp	c++17	OK
+graphs/flow/hungarian.cpp	gnu++20	OK
+graphs/flow/hungarian_wf26.cpp	c++17	OK
+graphs/flow/hungarian_wf26.cpp	gnu++20	OK
+graphs/flow/max_flow.cpp	c++17	no matching function for call to 'std::vector<std::vector<long long int> >::resize(int&, vi)'
+graphs/flow/max_flow.cpp	gnu++20	no matching function for call to 'std::vector<std::vector<long long int> >::resize(int&, vi)'
+graphs/flow/max_flow_min_cost.cpp	c++17	OK
+graphs/flow/max_flow_min_cost.cpp	gnu++20	OK
+graphs/flow/max_flow_min_cost_multiedge.cpp	c++17	OK
+graphs/flow/max_flow_min_cost_multiedge.cpp	gnu++20	OK
+graphs/flow/maximum_bipartite_matching.cpp	c++17	'vb' does not name a type; did you mean 'vi'?
+graphs/flow/maximum_bipartite_matching.cpp	gnu++20	'vb' does not name a type; did you mean 'vi'?
+graphs/flow/min_cost_flow.cpp	c++17	OK
+graphs/flow/min_cost_flow.cpp	gnu++20	OK
+graphs/flow/min_cost_flow_wf26.cpp	c++17	OK
+graphs/flow/min_cost_flow_wf26.cpp	gnu++20	OK
+graphs/floyd_warshall.cpp	c++17	OK
+graphs/floyd_warshall.cpp	gnu++20	OK
+graphs/floyd_warshall_wf26.cpp	c++17	OK
+graphs/floyd_warshall_wf26.cpp	gnu++20	OK
+graphs/ford_fulkerson.cpp	c++17	'INF' was not declared in this scope
+graphs/ford_fulkerson.cpp	gnu++20	'INF' was not declared in this scope
+graphs/ford_fulkerson_wf26.cpp	c++17	'INF' was not declared in this scope
+graphs/ford_fulkerson_wf26.cpp	gnu++20	'INF' was not declared in this scope
+graphs/kruskal.cpp	c++17	OK
+graphs/kruskal.cpp	gnu++20	OK
+graphs/prim.cpp	c++17	'mp' was not declared in this scope; did you mean 'p'?
+graphs/prim.cpp	gnu++20	'mp' was not declared in this scope; did you mean 'p'?
+graphs/strongly_connected_components.cpp	c++17	'vb' does not name a type; did you mean 'vi'?
+graphs/strongly_connected_components.cpp	gnu++20	'vb' does not name a type; did you mean 'vi'?
+graphs/strongly_connected_components_wf26.cpp	c++17	'vb' does not name a type; did you mean 'vi'?
+graphs/strongly_connected_components_wf26.cpp	gnu++20	'vb' does not name a type; did you mean 'vi'?
+graphs/topological_sort.cpp	c++17	OK
+graphs/topological_sort.cpp	gnu++20	OK
+graphs/topological_sort_wf26.cpp	c++17	OK
+graphs/topological_sort_wf26.cpp	gnu++20	OK
+graphs/two_sat.cpp	c++17	'vb' does not name a type; did you mean 'vi'?
+graphs/two_sat.cpp	gnu++20	'vb' does not name a type; did you mean 'vi'?
+graphs/two_sat_wf26.cpp	c++17	'vb' does not name a type; did you mean 'vi'?
+graphs/two_sat_wf26.cpp	gnu++20	'vb' does not name a type; did you mean 'vi'?
+math/bell.cpp	c++17	OK
+math/bell.cpp	gnu++20	OK
+math/berlekamp_massey.cpp	c++17	OK
+math/berlekamp_massey.cpp	gnu++20	OK
+math/binomial_coefficients.cpp	c++17	OK
+math/binomial_coefficients.cpp	gnu++20	OK
+math/catalan.cpp	c++17	OK
+math/catalan.cpp	gnu++20	OK
+math/fft.cpp	c++17	OK
+math/fft.cpp	gnu++20	OK
+math/fft_mod.cpp	c++17	OK
+math/fft_mod.cpp	gnu++20	OK
+math/fft_mod_wf26.cpp	c++17	OK
+math/fft_mod_wf26.cpp	gnu++20	OK
+math/fht.cpp	c++17	cannot convert 'int*' to 'll*' {aka 'long long int*'}
+math/fht.cpp	gnu++20	cannot convert 'int*' to 'll*' {aka 'long long int*'}
+math/fht_wf26.cpp	c++17	cannot convert 'int*' to 'll*' {aka 'long long int*'}
+math/fht_wf26.cpp	gnu++20	cannot convert 'int*' to 'll*' {aka 'long long int*'}
+math/fractions.cpp	c++17	OK
+math/fractions.cpp	gnu++20	OK
+math/gaussian_elimination.cpp	c++17	'INF' was not declared in this scope
+math/gaussian_elimination.cpp	gnu++20	'INF' was not declared in this scope
+math/gaussian_elimination_wf26.cpp	c++17	'INF' was not declared in this scope
+math/gaussian_elimination_wf26.cpp	gnu++20	'INF' was not declared in this scope
+math/inverse_matrix.cpp	c++17	OK
+math/inverse_matrix.cpp	gnu++20	OK
+math/inverse_matrix_wf26.cpp	c++17	'INF' was not declared in this scope
+math/inverse_matrix_wf26.cpp	gnu++20	'INF' was not declared in this scope
+math/iterate_submask.cpp	c++17	SKIP
+math/iterate_submask.cpp	gnu++20	SKIP
+math/lagrange.cpp	c++17	'vii' was not declared in this scope; did you mean 'vi'?
+math/lagrange.cpp	gnu++20	'vii' was not declared in this scope; did you mean 'vi'?
+math/lagrange_wf26.cpp	c++17	'vii' was not declared in this scope; did you mean 'vi'?
+math/lagrange_wf26.cpp	gnu++20	'vii' was not declared in this scope; did you mean 'vi'?
+math/linear_rec.cpp	c++17	OK
+math/linear_rec.cpp	gnu++20	OK
+math/matrix_fast_pow.cpp	c++17	OK
+math/matrix_fast_pow.cpp	gnu++20	OK
+math/matrix_reduce.cpp	c++17	'EPS' was not declared in this scope
+math/matrix_reduce.cpp	gnu++20	'EPS' was not declared in this scope
+math/matrix_reduce_wf26.cpp	c++17	'EPS' was not declared in this scope
+math/matrix_reduce_wf26.cpp	gnu++20	'EPS' was not declared in this scope
+math/ntt.cpp	c++17	OK
+math/ntt.cpp	gnu++20	OK
+math/polynomial.cpp	c++17	'mp' was not declared in this scope; did you mean 'p'?
+math/polynomial.cpp	gnu++20	'mp' was not declared in this scope; did you mean 'p'?
+math/print_int128.cpp	c++17	OK
+math/print_int128.cpp	gnu++20	OK
+math/print_int128_wf26.cpp	c++17	OK
+math/print_int128_wf26.cpp	gnu++20	OK
+math/random.cpp	c++17	OK
+math/random.cpp	gnu++20	OK
+math/random_wf26.cpp	c++17	expected constructor, destructor, or type conversion before '(' token
+math/random_wf26.cpp	gnu++20	expected constructor, destructor, or type conversion before '(' token
+math/shortest_path_matrix_exp.cpp	c++17	OK
+math/shortest_path_matrix_exp.cpp	gnu++20	OK
+math/simplex.cpp	c++17	'EPS' was not declared in this scope
+math/simplex.cpp	gnu++20	'EPS' was not declared in this scope
+math/simplex_wf26.cpp	c++17	'EPS' was not declared in this scope
+math/simplex_wf26.cpp	gnu++20	'EPS' was not declared in this scope
+math/simpson.cpp	c++17	OK
+math/simpson.cpp	gnu++20	OK
+number_theory/binary_exponentiation_inverse.cpp	c++17	OK
+number_theory/binary_exponentiation_inverse.cpp	gnu++20	OK
+number_theory/binary_exponentiation_inverse_wf26.cpp	c++17	OK
+number_theory/binary_exponentiation_inverse_wf26.cpp	gnu++20	OK
+number_theory/chinese_remainder.cpp	c++17	'ii' does not name a type; did you mean 'vi'?
+number_theory/chinese_remainder.cpp	gnu++20	'ii' does not name a type; did you mean 'vi'?
+number_theory/chinese_remainder_wf26.cpp	c++17	'ii' does not name a type; did you mean 'vi'?
+number_theory/chinese_remainder_wf26.cpp	gnu++20	'ii' does not name a type; did you mean 'vi'?
+number_theory/diophantine.cpp	c++17	OK
+number_theory/diophantine.cpp	gnu++20	OK
+number_theory/discrete_log.cpp	c++17	OK
+number_theory/discrete_log.cpp	gnu++20	OK
+number_theory/discrete_log_wf26.cpp	c++17	OK
+number_theory/discrete_log_wf26.cpp	gnu++20	OK
+number_theory/discrete_root.cpp	c++17	'mp' was not declared in this scope; did you mean 'my'?
+number_theory/discrete_root.cpp	gnu++20	'mp' was not declared in this scope; did you mean 'my'?
+number_theory/divisors.cpp	c++17	OK
+number_theory/divisors.cpp	gnu++20	OK
+number_theory/miller_rabin_pollard_rho.cpp	c++17	OK
+number_theory/miller_rabin_pollard_rho.cpp	gnu++20	OK
+number_theory/mod_ops.cpp	c++17	OK
+number_theory/mod_ops.cpp	gnu++20	OK
+number_theory/modint.cpp	c++17	OK
+number_theory/modint.cpp	gnu++20	OK
+number_theory/moebius.cpp	c++17	OK
+number_theory/moebius.cpp	gnu++20	OK
+number_theory/prime_sieve.cpp	c++17	'vb' was not declared in this scope; did you mean 'vi'?
+number_theory/prime_sieve.cpp	gnu++20	'vb' was not declared in this scope; did you mean 'vi'?
+number_theory/prime_sieve_wf26.cpp	c++17	'vb' was not declared in this scope; did you mean 'vi'?
+number_theory/prime_sieve_wf26.cpp	gnu++20	'vb' was not declared in this scope; did you mean 'vi'?
+number_theory/totient_sieve.cpp	c++17	OK
+number_theory/totient_sieve.cpp	gnu++20	OK
+strings/aho_corasick.cpp	c++17	'MAXN' was not declared in this scope
+strings/aho_corasick.cpp	gnu++20	'MAXN' was not declared in this scope
+strings/dynamic_hash.cpp	c++17	'assert' was not declared in this scope
+strings/dynamic_hash.cpp	gnu++20	'assert' was not declared in this scope
+strings/dynamic_hash_wf26.cpp	c++17	'assert' was not declared in this scope
+strings/dynamic_hash_wf26.cpp	gnu++20	'assert' was not declared in this scope
+strings/find_kth_substr_repetitions.cpp	c++17	OK
+strings/find_kth_substr_repetitions.cpp	gnu++20	OK
+strings/hashing.cpp	c++17	OK
+strings/hashing.cpp	gnu++20	OK
+strings/manacher.cpp	c++17	no matching function for call to 'min(__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type&, ll)'
+strings/manacher.cpp	gnu++20	no matching function for call to 'min(__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type&, ll)'
+strings/manacher_wf26.cpp	c++17	no matching function for call to 'min(__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type&, ll)'
+strings/manacher_wf26.cpp	gnu++20	no matching function for call to 'min(__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type&, ll)'
+strings/palindromic_tree.cpp	c++17	OK
+strings/palindromic_tree.cpp	gnu++20	OK
+strings/prefix_function.cpp	c++17	OK
+strings/prefix_function.cpp	gnu++20	OK
+strings/rabin_karp.cpp	c++17	OK
+strings/rabin_karp.cpp	gnu++20	OK
+strings/suffix_array.cpp	c++17	OK
+strings/suffix_array.cpp	gnu++20	OK
+strings/suffix_automaton.cpp	c++17	OK
+strings/suffix_automaton.cpp	gnu++20	OK
+strings/suffix_automaton_wf26.cpp	c++17	OK
+strings/suffix_automaton_wf26.cpp	gnu++20	OK
+strings/trie.cpp	c++17	OK
+strings/trie.cpp	gnu++20	OK
+strings/z_function.cpp	c++17	OK
+strings/z_function.cpp	gnu++20	OK
+trees/binary_lifting.cpp	c++17	'LOG' was not declared in this scope
+trees/binary_lifting.cpp	gnu++20	'LOG' was not declared in this scope
+trees/centroid.cpp	c++17	OK
+trees/centroid.cpp	gnu++20	OK
+trees/centroid_cses.cpp	c++17	'MAXN' was not declared in this scope
+trees/centroid_cses.cpp	gnu++20	'MAXN' was not declared in this scope
+trees/diameter.cpp	c++17	'MAXN' was not declared in this scope
+trees/diameter.cpp	gnu++20	'MAXN' was not declared in this scope
+trees/dsu_on_tree.cpp	c++17	'vii' does not name a type; did you mean 'vi'?
+trees/dsu_on_tree.cpp	gnu++20	'vii' does not name a type; did you mean 'vi'?
+trees/dynamic_connectivity.cpp	c++17	'assert' was not declared in this scope
+trees/dynamic_connectivity.cpp	gnu++20	'assert' was not declared in this scope
+trees/find_centroid.cpp	c++17	'MAXN' was not declared in this scope
+trees/find_centroid.cpp	gnu++20	'MAXN' was not declared in this scope
+trees/hld.cpp	c++17	'NEUT' was not declared in this scope
+trees/hld.cpp	gnu++20	'NEUT' was not declared in this scope
+trees/isomorphism_centroid.cpp	c++17	OK
+trees/isomorphism_centroid.cpp	gnu++20	OK
+trees/lca.cpp	c++17	OK
+trees/lca.cpp	gnu++20	OK
+trees/lca_wf26.cpp	c++17	OK
+trees/lca_wf26.cpp	gnu++20	OK
+trees/link_cut_tree.cpp	c++17	OK
+trees/link_cut_tree.cpp	gnu++20	OK
+trees/small_to_large.cpp	c++17	'MAXN' was not declared in this scope
+trees/small_to_large.cpp	gnu++20	'MAXN' was not declared in this scope
+trees/small_to_large_wf26.cpp	c++17	'MAXN' was not declared in this scope
+trees/small_to_large_wf26.cpp	gnu++20	'MAXN' was not declared in this scope
