@@ -7,11 +7,11 @@
  * Uso: sieve_moebius(n); // llena moebius[] y prime
  */
 vector<int> prime;
-bool is_composite[MAXN];
-int moebius[MAXN];
+vector<bool> is_composite;
+vector<int> moebius;
 
 void sieve_moebius(int n) {
-    fill(is_composite, is_composite + n, false);
+    is_composite.assign(n, false); moebius.assign(max(n, 2), 0);
     moebius[1] = 1;
     forr(i, 2, n){
         if(!is_composite[i]){

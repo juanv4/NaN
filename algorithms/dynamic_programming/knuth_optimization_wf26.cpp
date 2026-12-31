@@ -1,5 +1,4 @@
 const ll INF = (ll)(1e18+10);
-const int MAXN = 5005;
 vector <ll> prefix;
 
 // Sea Pos(i,j) la posicion del corte que optimiza la dp, intervalo [i,j]
@@ -13,7 +12,7 @@ ll suma(int i, int j) {
 
 ll solve_Knuth(int n) {
     vector <ll> pos(n+1);
-    vector <vector <ll> > dp(MAXN,vector<ll>(MAXN,INF));
+    vector <vector <ll> > dp(n+1,vector<ll>(n+1,INF));
     for(int i = 0; i < n; i++) dp[i][i] = 0, pos[i] = i;
 
     for(int len = 1; len < n; len++) {

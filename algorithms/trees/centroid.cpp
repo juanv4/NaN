@@ -2,16 +2,15 @@
  * Nombre: Centroid Decomposition (arbol de centroides)
  * Descripcion: Descomposicion en centroides que arma el centroid tree (c_tree),
  *   guarda el padre de cada nodo en la descomposicion (fat) y la raiz (centro).
- *   Usa arreglos globales de tamano MAXN.
  * Tiempo: build O(n log n)
  * Uso: centroid c(g, n); // c.c_tree, c.fat, c.centro
  */
 struct centroid {
 	vector<vector<int>> g; int n;
 	vector<vector<int>> c_tree;
-	bool tk[MAXN];
-	int fat[MAXN]; // father in centroid decomposition
-	int szt[MAXN]; // size of subtree
+	vector<bool> tk;
+	vector<int> fat; // father in centroid decomposition
+	vector<int> szt; // size of subtree
 	int centro = -1;
 	int calcsz(int x, int f){
 		szt[x]=1;
@@ -27,7 +26,7 @@ struct centroid {
 		for(auto y:g[x])if(!tk[y])cdfs(y,x);
 	}
 	centroid(vector <vector<int>> gg, int nn) {
-		g = gg; n = nn; memset(tk,false,sizeof(tk));cdfs();
+		g = gg; n = nn; tk.assign(n,false);fat.resize(n);szt.resize(n);cdfs();
 		c_tree.resize(n);
 		forn(i,n) {
 			if(fat[i] == -1) centro = i;

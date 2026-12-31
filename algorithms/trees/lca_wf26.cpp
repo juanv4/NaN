@@ -1,9 +1,9 @@
-const int MAXN = 200005, LOG = 20;  
+const int LOG = 20;
 
 struct LCA {
     int n, root;  
     vector<vector<int>> g;
-    int jmp[MAXN][LOG], depth[MAXN]; 
+    vector<array<int,LOG>> jmp; vector<int> depth; 
     void lca_dfs(int x) {
         for(int u : g[x]) {
             if(u == jmp[x][0]) continue;
@@ -13,8 +13,9 @@ struct LCA {
     }
 
     LCA(int tam, vector<vector<int>> &tree, int r): n(tam),root(r),g(tree) {
-        depth[root] = 0;
-        memset(jmp,-1,sizeof(jmp)); jmp[root][0] = root;
+        depth.assign(n,0); jmp.resize(n);
+        for(auto &j : jmp) j.fill(-1);
+        jmp[root][0] = root;
         lca_dfs(root);
         forr(k, 1, LOG){ forn(i, n){
                 if(jmp[i][k-1]<0) jmp[i][k] = -1;

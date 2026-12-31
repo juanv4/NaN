@@ -33,7 +33,7 @@ struct FordFulkerson {
 
 	int max_flow(int s, int t) {
 		int maxflow = 0;
-		vector <int> parent(MAXN,-1), flow(MAXN,-1);
+		vector <int> parent(SZ(g),-1), flow(SZ(g),-1);
 		DFS(s,parent,flow,s);
 		//~ forn(i,t) cerr << flow[i] << " "; cerr << endl;
 		while(flow[t] > 0) {

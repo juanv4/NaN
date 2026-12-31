@@ -5,7 +5,6 @@
  * Tiempo: O(V+E)
  * Uso: auto ans = BFS(start, n, g); // ans[i].d = distancia
  */
-const int MAXN = 200005;
 typedef long long tipo;
 tipo INF = (tipo)(1e18+7);
 

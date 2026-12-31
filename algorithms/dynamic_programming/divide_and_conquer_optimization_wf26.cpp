@@ -1,8 +1,10 @@
-ll costo[MAXN][MAXN];
+vector <vector <ll> > costo;
 
-vector <ll> last(MAXN), dp(MAXN);
+vector <ll> last, dp;
 
-void calc_costo(int n, vector <ll> &v) {}
+void calc_costo(int n, vector <ll> &v) {
+    costo.assign(n+1, vector<ll>(n)); // n+1 filas: compute lee costo[med+1][med] (grupo vacio = 0)
+}
 
 void compute(int l, int r, int optl, int optr) {
     if(l > r) return;
@@ -18,6 +20,7 @@ void compute(int l, int r, int optl, int optr) {
 }
 
 ll solve_dac(int n, int k) { 
+    last.resize(n), dp.assign(n,0);
     for(int i = 0; i < n; i++) last[i] = costo[0][i];
     for(int i = 2; i <= k; i++) {
         fill(all(dp),INF);

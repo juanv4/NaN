@@ -19,9 +19,8 @@ CD operator*(const CD& a, const CD& b){return CD(a.r*b.r-a.i*b.i,a.r*b.i+a.i*b.r
 CD operator+(const CD& a, const CD& b){return CD(a.r+b.r,a.i+b.i);}
 CD operator-(const CD& a, const CD& b){return CD(a.r-b.r,a.i-b.i);}
 const ld pi=acos(-1);
-const tipo MAXN=1<<21;
-CD cp1[MAXN+9],cp2[MAXN+9];
-tipo R[MAXN+9];
+vector<CD> cp1,cp2;
+vector<tipo> R;
 
 void dft(CD* a, tipo n, bool inv){
     forn(i, n) if(R[i]<i) swap(a[R[i]],a[i]);
@@ -42,13 +41,14 @@ vector<tipo> multiply(vector<tipo> &p1, vector<tipo> &p2){
     tipo n=SZ(p1)+SZ(p2)+1;
     tipo m=1,cnt=0;
     while(m<=n) m+=m,cnt++;
+    R.resize(m);
     forn(i, m){R[i]=0;forr(j,0,cnt)R[i]=(R[i]<<1)|((i>>j)&1);}
-    forn(i, m) cp1[i]=cp2[i]=0;
+    cp1.assign(m,CD()); cp2.assign(m,CD());
     forn(i, SZ(p1)) cp1[i]=p1[i];
     forn(i, SZ(p2)) cp2[i]=p2[i];
-    dft(cp1,m,0); dft(cp2,m,0);
+    dft(cp1.data(),m,0); dft(cp2.data(),m,0);
     forn(i, m) cp1[i]=cp1[i]*cp2[i];
-    dft(cp1,m,1);
+    dft(cp1.data(),m,1);
     vector<tipo> res;
     n -= 2;
     forn(i,n) res.pb((ll)floor(cp1[i].real()+.5));

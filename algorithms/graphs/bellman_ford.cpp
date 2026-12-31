@@ -7,7 +7,6 @@
  */
 
 typedef long long tipo;
-const int MAXN = 3000;
 tipo INF = (tipo)(1e18+7);
 
 struct arista {
@@ -18,10 +17,11 @@ struct nodo {
     int p; tipo d; //f -> parent, d -> distance
 };
 
-vector<nodo> ans(MAXN);
+vector<nodo> ans;
 vector<int> ciclo; 
 
 bool bFord(vector<arista> &lista, int n, int start) {
+    ans.resize(n);
     forn(i,n) ans[i].p = i, ans[i].d = INF;
     ans[start].d = 0; int x;
     forn(i,n) {

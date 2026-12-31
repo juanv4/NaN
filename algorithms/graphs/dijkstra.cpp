@@ -7,7 +7,6 @@
  * Uso: auto ans = Dijkstra(start, n, g); // ans[i].d, ans[i].a
  */
 typedef ll tipo;
-const int MAXN = 200005;
 
 struct arista {
     int x; tipo w; // x -> next node, w = weight
