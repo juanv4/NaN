@@ -328,8 +328,8 @@ trees/dynamic_connectivity.cpp	c++17	'assert' was not declared in this scope
 trees/dynamic_connectivity.cpp	gnu++20	'assert' was not declared in this scope
 trees/find_centroid.cpp	c++17	'MAXN' was not declared in this scope
 trees/find_centroid.cpp	gnu++20	'MAXN' was not declared in this scope
-trees/hld.cpp	c++17	'NEUT' was not declared in this scope
-trees/hld.cpp	gnu++20	'NEUT' was not declared in this scope
+trees/hld.cpp	c++17	OK
+trees/hld.cpp	gnu++20	OK
 trees/isomorphism_centroid.cpp	c++17	OK
 trees/isomorphism_centroid.cpp	gnu++20	OK
 trees/lca.cpp	c++17	OK

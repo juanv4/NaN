@@ -1,10 +1,13 @@
 /**
  * Nombre: Heavy-Light Decomposition
- * Descripcion: HLD sobre un arbol con valores en los nodos, apoyado en un
- *   segment tree para responder queries de camino (por defecto max) y updates
- *   puntuales. Cambiar op()/NEUT para otra operacion.
+ * Descripcion: HLD sobre un arbol con valores en los nodos, apoyado en un segment
+ *   tree para responder queries de camino (por defecto suma) y updates puntuales.
+ *   Pegar debajo de "Segment Tree iterativo (point update, range query)": la
+ *   operacion se cambia solo ahi (op y NEUT). Nodos 0..n-1, raiz 0.
+ *   Valores en aristas: guardarlos en el hijo y excluir el LCA de la query.
  * Tiempo: build O(n), query/update O(log^2 n)
- * Uso: hld h(n, g, values); h.query_hld(a,b); h.update_hld(p,val);
+ * Uso: hld h(n, g, values); // values es vector<ll>
+ *   h.query_hld(a,b); h.update_hld(p,val);
  */
 struct hld {
 	#define rs(x) resize(x)
@@ -46,13 +49,13 @@ struct hld {
 	}
 	
 	void op(ll &res, int a, int b) { // Set operation
-		res = max(res, st.query(pos[a],pos[b]));
+		res = st.op(res, st.query(pos[a],pos[b]));
 		// ------- for segtree recursive use ---------- 
 		// res = max(res, st.query(pos[a],pos[b]).ans); 
 	}
 	
 	tipo query_hld(int a, int b) {
-		tipo res = NEUT;
+		tipo res = st.NEUT;
 		for(; top[a] != top[b]; b = parent[top[b]]) {
 			if(depth[top[a]] > depth[top[b]]) swap(a, b);
 			op(res,top[b],b);
